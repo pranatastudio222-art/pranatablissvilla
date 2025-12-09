@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pranata Bliss Villa</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+            color: #333;
+        }
+
+        header {
+            background: #000000;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 30px;
+        }
+		.slideshow-container {
+			width: 100%;
+			height: 90vh;
+			height: 90svh;
+			position: relative;
+			overflow: hidden;
+			background: black;
+		}
+
+		.slide {
+			position: absolute;
+			width: 100%;
+			height:100%;
+			background-size: cover;
+			background-repeat: no-repeat;
+			background-position: center;
+			opacity: 0;
+			animation: fadeSlide 16s infinite;
+			will-change: opacity, transform;
+		}
+
+		/* FIX universal responsive */
+			background-size: cover;
+			-webkit-background-size: cover; /* Safari */
+			-moz-background-size: cover;
+			-o-background-size: cover;
+
+			opacity: 0;
+			animation: fadeSlide 16s infinite;
+		}
+		/* Set timing per foto */
+		.slide:nth-child(1) { animation-delay: 0s; }
+		.slide:nth-child(2) { animation-delay: 4s; }
+		.slide:nth-child(3) { animation-delay: 8s; }
+		.slide:nth-child(4) { animation-delay: 12s; }
+
+		/* Animasi fade */
+		@keyframes fadeSlide {
+			0% { opacity: 0; }
+			10% { opacity: 1; }
+			25% { opacity: 1; }
+			35% { opacity: 0; }
+			100% { opacity: 0; }
+		}
+		
+		.hero {
+		  width: 100%;
+		  height: 100vh;
+		  background-size: cover;
+		  background-position: center center;
+		  background-repeat: no-repeat;
+		  -webkit-background-size: cover;
+		}
+
+		img {
+		  max-width: 100%;
+		  height: auto;
+		  -webkit-user-select: none;
+		  -webkit-touch-callout: none;
+		  image-rendering: auto;
+		  object-fit: cover;
+}
+
+		/* HP sangat kecil */
+		@media (max-width: 300px) {
+			.slideshow-container {
+				height: 169px;
+			}
+		}
+
+		/* Mode portrait HP */
+		@media (orientation: portrait) {
+			.slideshow-container {
+				height: 300px;
+			}
+		}
+
+		@media (orientation: portrait) {
+			.slideshow-container {
+				height: 300px;
+			}
+		}
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            background: #222;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: gold;
+        }
+
+        .section {
+            padding: 50px;
+            text-align: center;
+        }
+		
+		div a button:hover {
+			transform: scale(1.1);
+			background: #ffd700;
+		}
+
+        .gallery img {
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+            margin: 10px;
+            border-radius: 10px;
+            transition: transform 0.5s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.1);
+        }
+
+        /* Animasi background */
+        .animated-bg {
+            width: 100%;
+            height: 400px;
+            background-size: cover;
+            background-position: center;
+            animation: zoomEffect 10s infinite alternate;
+        }
+
+        @keyframes zoomEffect {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.15); }
+        }
+
+        footer {
+            background: black;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>Pranata Bliss Villa</header>
+
+<nav>
+    <a href="#tentang">Tentang Villa</a>
+    <a href="#galeri">Galeri</a>
+    <a href="#booking">Info Booking</a>
+</nav>
+
+<div class="slideshow-container">
+	<div class="slide" style="background-image: url('https://i.ibb.co/HLLNGPpf/villa-5.jpg');"></div>
+	<div class="slide" style="background-image: url('https://i.ibb.co/0Hf6zys/villa-2.jpg');"></div>
+	<div class="slide" style="background-image: url('https://i.ibb.co/hFKsSp0N/villa-16.jpg');"></div>
+	<div class="slide" style="background-image: url('https://i.ibb.co/8DMycRL3/villa-30.jpg');"></div>
+</div>
+
+<section id="tentang" class="section">
+    <h2>Tentang Villa</h2>
+    <p>Villa Luxury Paradise menawarkan pengalaman menginap terbaik, dengan pemandangan menakjubkan,
+        fasilitas lengkap, serta suasana yang nyaman dan elegan.</p>
+</section>
+
+<section id="galeri" class="section gallery">
+    <h2>Galeri Villa</h2>
+	<div style="text-align:center; margin-top:30px;">
+    <a href="https://photos.app.goo.gl/hxAcNTKHiHcJvhcE6" target="_blank">
+        <button style="
+            padding: 15px 35px;
+            background: gold;
+            border: none;
+            border-radius: 10px;
+            font-size: 20px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        ">
+            📁 Full Gallery
+        </button>
+    </a>
+</div>
+
+	<img src="https://i.ibb.co/RTCpLTJG/villa-1.jpg" alt="villa-1" border="0">
+	<img src="https://i.ibb.co/0Hf6zys/villa-2.jpg" alt="villa-2" border="0">
+	<img src="https://i.ibb.co/Rp984tK8/villa-3.jpg" alt="villa-3" border="0">
+	<img src="https://i.ibb.co/HLLNGPpf/villa-5.jpg" alt="villa-5" border="0">
+	<img src="https://i.ibb.co/whryXB9F/villa-6.jpg" alt="villa-6" border="0">
+	<img src="https://i.ibb.co/8vsWdW4/villa-7.jpg" alt="villa-7" border="0">
+	<img src="https://i.ibb.co/nqcSpKhk/villa-8.jpg" alt="villa-8" border="0">
+	<img src="https://i.ibb.co/nqYTqDYJ/villa-9.jpg" alt="villa-9" border="0">
+	<img src="https://i.ibb.co/jP06TGJQ/villa-11.jpg" alt="villa-11" border="0">
+	<img src="https://i.ibb.co/BV63ysrK/villa-23.jpg" alt="villa-23" border="0">
+
+</section>
+
+<section id="booking" class="section">
+    <h2>Info Booking</h2>
+    <p>Hubungi kami untuk reservasi:</p>
+    <p>📞 081337105437<br>📧 pranatavilla@gmail.com</p>
+    <a href="https://wa.me/6281337105437?text=Halo%20saya%20ingin%20booking%20villa" target="_blank">
+        <button style="padding: 12px 25px; background: gold; border: none; cursor: pointer; font-size: 18px; border-radius:10px;">
+            Pesan Sekarang
+        </button>
+    </a>
+</section>
+
+<footer>
+    Thank You
+</footer>
+
+</body>
+</html>
